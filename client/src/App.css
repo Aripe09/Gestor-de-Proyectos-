@@ -1,0 +1,32 @@
+body {
+  margin: 0;
+  font-family: "Segoe UI", sans-serif;
+  background: linear-gradient(135deg, #5151ce, #3a3a5a);
+  color: white;
+}
+
+h2 {
+  margin-top: 20px;
+}
+
+input, select, textarea {
+  padding: 10px;
+  border-radius: 10px;
+  border: none;
+  margin: 5px 0;
+  width: 100%;
+}
+
+button {
+  background: #00c6ff;
+  border: none;
+  padding: 10px;
+  border-radius: 10px;
+  color: white;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+button:hover {
+  background: #0096c7;
+}
